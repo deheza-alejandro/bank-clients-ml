@@ -15,7 +15,10 @@ build/
 dist/
 wheels/
 *.egg-info/
+
+# Linters & tools cache
 .ruff_cache/
+.rumdl_cache/
 
 # Notebooks
 *.ipynb
