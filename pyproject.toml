@@ -159,6 +159,7 @@ exclude = [
     "vendor",
     "dist",
     "build",
+    ".pytest_cache",
 
     # Specific files or patterns
     "CHANGELOG.md",
